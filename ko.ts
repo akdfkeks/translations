@@ -3065,11 +3065,11 @@ However, in the meantime, the alpha channel of the image is lost.</source>
     </message>
     <message>
         <source>then</source>
-        <translation>그때</translation>
+        <translation>실행 후</translation>
     </message>
     <message>
         <source>quit snipping</source>
-        <translation>빠른 캡쳐</translation>
+        <translation>캡처모드 종료</translation>
     </message>
     <message>
         <source>Ignore Win key:</source>
